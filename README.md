@@ -226,5 +226,3 @@ The I-CAN assessment uses two scales to determine support needs: **Frequency** a
 | Goal Focus | Example Support Activity | Likely Frequency | Likely Type |
 | :--- | :--- | :--- | :--- |
 | Mobility/Fitness | Consultation with physiotherapist for exercise program | 1. Occasionally | 4. Extensive |
-
-Would you like me to extract the "Client Details" free-text fields into a checklist for you?
